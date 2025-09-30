@@ -1,0 +1,111 @@
+.user_stories_container {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 16px;
+  align-items: center !important;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+/* Slider container */
+.slider-container {
+  list-style: none;
+  width: 100%;
+  margin: 0px;
+  align-items: center;
+  padding-left: 0px;
+}
+
+/* Individual story item */
+.story-container {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  max-width: 80px;
+}
+
+/* Story image */
+.storyImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #e1306c;
+  padding: 2px;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+/* Username */
+.userName {
+  font-size: 12px;
+  margin-top: 4px;
+  text-align: center;
+  color: #262626;
+  max-width: 70px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Loader */
+.user-story-loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px;
+}
+
+/* Failure View */
+.failure_view_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.user_story_failure_img {
+  width: 150px;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+.failure_heading {
+  font-size: 16px;
+  color: #333333;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.failure-button {
+  background-color: #4094ef;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.failure-button:hover {
+  background-color: #347fd2;
+}
+
+/* Slick arrows */
+.slick-prev:before,
+.slick-next:before {
+  color: #333;
+  font-size: 18px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .storyImg {
+    width: 50px;
+    height: 50px;
+  }
+
+  .userName {
+    font-size: 10px;
+    max-width: 60px;
+  }
+}
